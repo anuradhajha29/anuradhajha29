@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi there, I'm Anuradha Jha! 👋
 
-<!--
-**anuradhajha29/anuradhajha29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 Second-Year B.Tech Student | Aspiring Web Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a second-year B.Tech student at **MIET, Meerut**, passionate about technology, programming, and building things for the web.
+
+I'm currently exploring Web Development, improving my programming skills, and working on projects that help me learn through practical experience.
+
+---
+
+### 🚀 About Me
+
+- 🎓 Pursuing B.Tech at MIET, Meerut.
+- 💻 Currently learning Web Development.
+- 🌱 Exploring HTML, CSS, JavaScript and modern web technologies.
+- 🛠️ Interested in building real-world projects.
+- 🎯 Goal: Become a skilled Full-Stack Developer.
+- 📚 Believe in learning by building and improving every day.
+
+---
+
+### 💻 Tech Stack & Learning
+
+**Currently Exploring:**
+
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+
+---
+
+### 📂 Featured Projects
+
+| Project | Description |
+|---|---|
+| RoadVision-AI | AI-based road inspection project |
+
+More projects coming soon!
+
+---
+
+### 📊 GitHub Journey
+
+I use GitHub to share my learning journey, practice coding, and showcase my projects.
+
+---
+
+### 🤝 Connect With Me
+
+- GitHub: [@anuradhajha29](https://github.com/anuradhajha29)
+- LinkedIn: https://www.linkedin.com/in/anu-jha-366273427?utm_source=share_via&utm_content=profile&utm_medium=member_android
+
+---
+
+⭐ Thanks for visiting my profile!
+
+**"Learning every day, building every day, growing every day."** 🚀
