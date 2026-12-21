@@ -51,7 +51,7 @@ I use GitHub to share my learning journey, practice coding, and showcase my proj
 ### 🤝 Connect With Me
 
 - GitHub: [@anuradhajha29](https://github.com/anuradhajha29)
-- LinkedIn: https://www.linkedin.com/in/anu-jha-366273427?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn: [@Anu Jha](https://www.linkedin.com/in/anu-jha-366273427?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
